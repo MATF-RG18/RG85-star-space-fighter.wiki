@@ -2,5 +2,3 @@
 
 
 * implementacija funkcije za iscrtavanje letelice 
-* poboljsana letelica 
-* rad na generatoru prepreka
